@@ -1,5 +1,6 @@
 Welcome to the Proyecto-Final-Movil-2025-2 wiki!
-<img width="573" height="238" alt="image" src="https://github.com/user-attachments/assets/30d323ab-34e9-41fd-9c29-429f4a6d2682" />
+<img width="574" height="212" alt="image" src="https://github.com/user-attachments/assets/4f40c44f-a094-4659-b9ee-29a5529fe604" />
+
 ## Criterios de éxito
 
 ## Historias de usuarios
