@@ -14,7 +14,7 @@ El documento a continuación detalla los **criterios de éxito, historias de usu
 
 ---
 
-### 1. Autenticación
+**_1. Autenticación_**  
 **Objetivo**  
 Permitir que los usuarios ingresen con sus credenciales registradas.  
 
@@ -23,7 +23,7 @@ Si el usuario introduce correctamente su usuario y contraseña, accede a su cuen
 
 ---
 
-### 2. Registro
+**_2. Registro_**  
 **Objetivo**  
 Permitir que nuevos usuarios se registren en la aplicación.  
 
@@ -32,7 +32,7 @@ Al completar todos los campos requeridos correctamente, se crea un nuevo usuario
 
 ---
 
-### 3. Navegación de menús
+**_3. Navegación de menús_**  
 **Objetivo**  
 Visualizar los menús de los restaurantes con todos sus productos.  
 
@@ -41,7 +41,7 @@ Los menús se muestran organizados por restaurante y categoría, cada producto c
 
 ---
 
-### 4. Carrito funcional
+**_4. Carrito funcional_**  
 **Objetivo**  
 Permitir que los usuarios agreguen productos al carrito y gestionen su contenido.  
 
@@ -50,7 +50,7 @@ El usuario puede añadir, eliminar o modificar la cantidad de productos en su ca
 
 ---
 
-### 5. Registro y gestión de pedidos
+**_5. Registro y gestión de pedidos_**  
 **Objetivo**  
 Registrar los pedidos realizados por los usuarios y permitir su cancelación antes de ser procesados.  
 
@@ -59,7 +59,7 @@ Cada pedido queda registrado con su estado (pendiente, en proceso, entregado o c
 
 ---
 
-### 6. Visualización de locales en mapa interactivo
+**_6. Visualización de locales en mapa interactivo_**  
 **Objetivo**  
 Mostrar los restaurantes disponibles en un mapa utilizando Google Maps.  
 
@@ -68,7 +68,7 @@ El usuario puede visualizar los locales cercanos, ver detalles al hacer clic en 
 
 ---
 
-### 7. Reseñas y valoraciones
+**_7. Reseñas y valoraciones_**  
 **Objetivo**  
 Permitir que los usuarios agreguen y visualicen reseñas de los restaurantes o productos.  
 
@@ -77,7 +77,7 @@ Los usuarios pueden dejar una reseña con calificación y comentario, y estas se
 
 ---
 
-### 8. Gestión de datos del usuario
+**_8. Gestión de datos del usuario_**  
 **Objetivo**  
 Permitir que los usuarios editen su información personal y cierren sesión cuando lo deseen.  
 
@@ -86,7 +86,7 @@ Los usuarios pueden actualizar su perfil, cambiar su contraseña y cerrar sesió
 
 ---
 
-### 9. Panel de administración (gestión de inventario)
+**_9. Panel de administración (gestión de inventario)_**  
 **Objetivo**  
 Permitir a los usuarios administradores gestionar el inventario de productos.  
 
@@ -95,7 +95,7 @@ Los administradores pueden agregar, editar o eliminar productos y actualizar su 
 
 ---
 
-### 10. Chatbot de recomendaciones
+**_10. Chatbot de recomendaciones_**  
 **Objetivo**  
 Implementar un chatbot que sugiera alimentos según las preferencias del usuario o el historial de pedidos.  
 
@@ -104,7 +104,7 @@ El chatbot responde de manera coherente, recomienda productos según los gustos 
 
 ---
 
-### 11. Escaneo de código QR para mesas
+**_11. Escaneo de código QR para mesas_**  
 **Objetivo**  
 Permitir el acceso a una sala compartida mediante un código QR ubicado en la mesa.  
 
@@ -113,7 +113,7 @@ Al escanear el código QR, los usuarios ingresan automáticamente a una sala don
 
 ---
 
-### 12. Pedidos colaborativos en sala
+**_12. Pedidos colaborativos en sala_**  
 **Objetivo**  
 Facilitar que cada persona en una misma mesa agregue individualmente lo que desea pedir y pague directamente desde su dispositivo.  
 
