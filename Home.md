@@ -1,4 +1,11 @@
-Welcome to the Proyecto-Final-Movil-2025-2 wiki!
+# Proyecto Final Móvil 2025-2: Aplicación de Gestión de Logística de Alimentos
+
+Este proyecto consiste en el desarrollo de una aplicación móvil interactiva orientada a la **gestión logística de pedidos de alimentos en restaurantes**. La aplicación permite a los usuarios visualizar menús, realizar pedidos, gestionar su carrito de compras, calificar productos y participar en experiencias colaborativas dentro de una misma mesa mediante códigos QR.  
+
+El desarrollo se realiza utilizando **React Native (con Expo CLI y Expo Go)** para garantizar compatibilidad en dispositivos **iOS y Android**, junto con **Supabase** como servicio de autenticación y base de datos en tiempo real. Esta combinación tecnológica permite crear una solución moderna, escalable y segura para la administración de pedidos, inventario y experiencia del cliente.  
+
+El documento a continuación detalla los **criterios de éxito, historias de usuario, requisitos funcionales y no funcionales, restricciones, riesgos y arquitectura** del sistema, con el fin de servir como guía técnica y organizativa para el desarrollo del proyecto académico.
+
 
 ---
 ## Criterios de Éxito del Proyecto
