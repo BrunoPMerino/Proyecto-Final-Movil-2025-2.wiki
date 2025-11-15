@@ -241,7 +241,9 @@ Cada usuario puede seleccionar sus productos dentro de la sala compartida, ver e
 - **Falta de control de versiones adecuado** o pérdida de avances si no se sincroniza correctamente el repositorio en GitHub.  
 
 ---
-
+## link de Figma
+* https://www.figma.com/design/w4NaNinMYFpCk4eB51guxw/Comida-Sabana--Copy-?node-id=72-729&t=hXCDsY9T3UF8Akvg-1
+---
 ## Arquitectura utilizada
 
 <img width="572" height="202" alt="image" src="https://github.com/user-attachments/assets/3b15afd1-8651-4e3d-9db2-0d8200283bac" />
