@@ -71,30 +71,12 @@ El usuario puede visualizar los locales cercanos, ver detalles al hacer clic en 
 
 ---
 
-**_7. Reseñas y valoraciones_**  
-**Objetivo**  
-Permitir que los usuarios agreguen y visualicen reseñas de los restaurantes o productos.  
-
-**Criterio de éxito**  
-Los usuarios pueden dejar una reseña con calificación y comentario, y estas se muestran junto a las reseñas de otros usuarios.
-
----
-
 **_8. Gestión de datos del usuario_**  
 **Objetivo**  
-Permitir que los usuarios editen su información personal y cierren sesión cuando lo deseen.  
+Permitir que los usuarios editen configuraciones de su perfil y cierren sesión cuando lo deseen.  
 
 **Criterio de éxito**  
 Los usuarios pueden actualizar su perfil, cambiar su contraseña y cerrar sesión correctamente, volviendo a la pantalla de inicio.
-
----
-
-**_9. Panel de administración (gestión de inventario)_**  
-**Objetivo**  
-Permitir a los usuarios administradores gestionar el inventario de productos.  
-
-**Criterio de éxito**  
-Los administradores pueden agregar, editar o eliminar productos y actualizar su disponibilidad en tiempo real.
 
 ---
 
@@ -109,21 +91,13 @@ El chatbot responde de manera coherente, recomienda productos según los gustos 
 
 **_11. Escaneo de código QR para mesas_**  
 **Objetivo**  
-Permitir el acceso a una sala compartida mediante un código QR ubicado en la mesa.  
+Permitir el filtrado de productos de un estrablecimiento especifico mediante un código QR.  
 
 **Criterio de éxito**  
-Al escanear el código QR, los usuarios ingresan automáticamente a una sala donde pueden realizar pedidos compartidos desde sus dispositivos.
+Al escanear el código QR, los usuarios ingresan automaticamente al home con un filtro para ver únicamente los productos de un restaurante.
 
 ---
 
-**_12. Pedidos colaborativos en sala_**  
-**Objetivo**  
-Facilitar que cada persona en una misma mesa agregue individualmente lo que desea pedir y pague directamente desde su dispositivo.  
-
-**Criterio de éxito**  
-Cada usuario puede seleccionar sus productos dentro de la sala compartida, ver el pedido total del grupo y realizar el pago individual o grupal sin errores.
-
----
 
 # Historias de Usuario por Épicas
 
@@ -136,29 +110,16 @@ Cada usuario puede seleccionar sus productos dentro de la sala compartida, ver e
 1. **Como usuario**, quiero un **formulario de inicio de sesión** con mi correo electrónico y contraseña para poder acceder a mi panel de control de forma segura.  
 2. **Como usuario**, quiero tener un **botón para cerrar sesión** para proteger mi privacidad y restringir el acceso a mi cuenta en cualquier dispositivo donde haya iniciado sesión.  
 3. **Como usuario**, quiero un **formulario de registro** con mi correo y contraseña para obtener acceso a mi panel de control.  
-4. **Como desarrollador**, quiero que los **usuarios accedan solo a los permisos correspondientes a su rol** (Cliente, POS, Admin), para garantizar el cumplimiento de la lógica de negocio y proteger la seguridad del sistema.
+4. **Como desarrollador**, quiero que los **usuarios accedan solo a los permisos correspondientes a su rol**, para garantizar el cumplimiento de la lógica de negocio y proteger la seguridad del sistema.
 
 ---
 
 ## Épica 2: Gestión de Pedidos y Carrito de Compras
 
-1. **Como usuario**, quiero que mi **pedido sea registrado** para que sea visible para el usuario POS y puedan decidir qué hacer con mi orden.  
-2. **Como usuario**, quiero **seleccionar la hora de entrega** de mi pedido para informar al usuario POS y que sea preparado en el momento adecuado.  
-3. **Como cliente**, quiero tener un **apartado de carrito de compras** donde pueda ver mis productos seleccionados, modificar cantidades, eliminar productos y realizar el pago de mi pedido.  
-4. **Como cliente**, quiero poder **revisar mi historial de pedidos** para ver qué he ordenado anteriormente y consultar detalles de mis pedidos.  
-5. **Como usuario POS**, quiero **revisar los pedidos** del restaurante al que pertenezco para gestionar las órdenes de los clientes y supervisar el estado de los pedidos en tiempo real.  
-6. **Como usuario POS**, quiero **actualizar el estado de los pedidos** para que el cliente pueda saber en qué estado está su pedido en cada momento.  
-7. **Como usuario POS**, quiero **cancelar pedidos** para evitar procesar órdenes que no se pueden realizar por falta de disponibilidad, errores o tiempos de entrega excesivos.  
-
----
-
-## Épica 3: Gestión de Inventario (POS)
-
-1. **Como usuario POS**, quiero **agregar productos al inventario**, incluyendo nombre, descripción, precio, cantidad, categoría y disponibilidad de venta, para mantener la base de datos actualizada.  
-2. **Como usuario POS**, quiero **eliminar productos del inventario** para mantener la base de datos actualizada en tiempo real y reflejar los cambios inmediatos en la interfaz de usuario.  
-3. **Como usuario POS**, quiero **buscar productos del inventario** para saber qué productos están disponibles y cuáles debo resurtir según su cantidad.  
-4. **Como usuario POS**, quiero que los **productos se actualicen en tiempo real** para poder ver su disponibilidad al instante sin tener que recargar la página.  
-5. **Como usuario POS**, quiero tener una **interfaz específica del restaurante** donde pueda gestionar pedidos recibidos y administrar el inventario de productos de forma ágil y eficiente.
+1. **Como usuario**, quiero que mi **pedido sea registrado** para que sea visible para el restaurante y puedan decidir qué hacer con mi orden.  
+2. **Como usuario**, quiero **seleccionar la hora de entrega** de mi pedido para informar al restaurante y que sea preparado en el momento adecuado.  
+3. **Como usuario**, quiero tener un **apartado de carrito de compras** donde pueda ver mis productos seleccionados, modificar cantidades y eliminar productos.  
+4. **Como usuario**, quiero poder **revisar mi historial de pedidos** para ver qué he ordenado anteriormente y consultar detalles de mis pedidos.  
 
 ---
 
@@ -177,27 +138,20 @@ Cada usuario puede seleccionar sus productos dentro de la sala compartida, ver e
 
 ---
 
-## Épica 6: Administración y Roles del Sistema
-
-1. **Como desarrollador**, quiero que los **usuarios tengan permisos limitados** según su rol (Cliente, POS, Admin) para proteger los recursos y datos del sistema.  
-2. **Como usuario POS o administrador**, quiero **supervisar el flujo completo de pedidos e inventario** desde una interfaz central, para garantizar la correcta operación del restaurante.
-
----
 
 # Requisitos del Proyecto
 
 ## Requisitos Funcionales
 
 - La aplicación debe permitir iniciar sesión y registrarse con **email y contraseña** usando **Supabase Auth**.  
-- La aplicación debe permitir **recuperar contraseña vía correo electrónico**.  
-- La app debe manejar **roles** (Cliente, POS, Admin) para **limitar funciones según el perfil**.  
+- La aplicación debe permitir **recuperar contraseña vía correo electrónico**.   
 - La aplicación debe mostrar el **catálogo por sede**, incluyendo **precio, stock, categoría y opciones de búsqueda/filtrado**.  
-- La app debe **actualizar el stock y precio desde el panel POS** en tiempo real.  
+- La app debe **actualizar el stock** en tiempo real.  
 - La aplicación debe permitir **crear pedidos**, **validar el stock al confirmar** y **registrar el historial de pedidos**.  
 - La aplicación debe gestionar **estados del pedido** en el flujo:  
   `pendiente → confirmado → listo → entregado / cancelado`.  
 - La aplicación debe permitir **calificar (1–5)** y **comentar un producto o pedido** después de ser marcado como *entregado*.  
-- La aplicación debe **listar las sedes** y, si el usuario otorga permiso, **mostrar las sedes cercanas**.  
+- La aplicación debe **listar los restaurantes** y mostrarlos al usuario mediante un mapa interactivo.
 - La aplicación debe incluir un **chatbot que recomiende productos** al usuario según sus preferencias.  
 - La aplicación debe permitir **escanear un código QR de una sede** para abrir directamente su catálogo.  
 - La aplicación debe poder **ejecutarse en dispositivos iOS y Android**.
@@ -222,7 +176,7 @@ Cada usuario puede seleccionar sus productos dentro de la sala compartida, ver e
 - El alcance funcional debe ajustarse al tiempo disponible y priorizar las **funciones principales sobre las complementarias**.  
 - La aplicación está pensada para **uso académico**, por lo que no se desplegará en un entorno productivo comercial.  
 - Los estudiantes deberán realizar la **documentación técnica completa** dentro del plazo, incluyendo diagramas, justificación de arquitectura y wiki funcional.  
-- El proyecto depende de la **estabilidad de los servicios gratuitos de Supabase y Google Maps API**, los cuales pueden presentar limitaciones de uso o caídas temporales.  
+- El proyecto depende de la **estabilidad de los servicios gratuitos de Supabase y Open Meteo API**, los cuales pueden presentar limitaciones de uso o caídas temporales.  
 - Solo se dispone de **dispositivos personales** para pruebas, lo que limita el alcance de testeo en iOS y Android.  
 
 ---
